@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyberpunk</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-black">
+    <div class="main w-full relative font-['helvetica']">
+      <!-- Navbar -->
+      <nav class="fixed w-full top-0 left-0 px-10 py-6 flex justify-between items-center z-50">
+        <img
+          class="w-[150px] mix-blend-screen saturate-150 contrast-125"
+          src="https://staticdelivery.nexusmods.com/mods/3333/images/headers/12384_1705481323.jpg"
+          alt="Cyberpunk Logo"
+        />
+        <div class="flex gap-5 items-center">
+          <a href="#" class="tracking-tight text-white hover:text-blue-400 transition-colors">Games</a>
+          <a href="#" class="tracking-tight text-white hover:text-blue-400 transition-colors">News</a>
+          <a href="#" class="tracking-tight text-white hover:text-blue-400 transition-colors">Community</a>
+          <a href="#" class="tracking-tight text-white hover:text-blue-400 transition-colors">Shop</a>
+          <a href="#" class="tracking-tight text-white hover:text-blue-400 transition-colors">Support</a>
+        </div>
+      </nav>
+
+      <!-- Hero -->
+     <section class="w-full h-screen overflow-hidden relative">
+  <!-- Glow (piche) -->
+  <div class="absolute w-[32rem] h-[32rem] rounded-full bg-blue-600 blur-3xl opacity-70
+              top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 -z-10"></div>
+
+  <!-- 3D Helmet Canvas -->
+  <canvas id="canvas" class="absolute inset-0 w-full h-full z-10"></canvas>
+
+  <!-- Cyberpunk Image (helmet ke upar) -->
+  <img
+    class="absolute w-[55%] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2
+           mix-blend-screen saturate-150 contrast-125 z-20 pointer-events-none"
+    src="https://staticdelivery.nexusmods.com/mods/3333/images/headers/12384_1705481323.jpg"
+    alt="Cyberpunk Overlay"
+  />
+</section>
+
+
+      <!-- Next Section -->
+      <!-- <section class="w-full h-screen relative bg-black">
+        <div class="w-full h-52 absolute top-0 left-0 bg-gradient-to-b from-black to-white"></div>
+      </section>
+    </div> -->
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
